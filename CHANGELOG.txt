@@ -1,3 +1,26 @@
+[1.1.3] - the update you can actually see
+
+  A patch, because nothing was added to MONI that
+  was not already there.
+
+  * THE LAUNCH CHECK SAID NOTHING YOU COULD SEE.
+    It wrote a line into the notification centre and
+    a sentence on the status bar, and both of those
+    are places a person has to go and look. Start
+    MONI, see nothing, and the new version is only
+    discovered by opening a list you had no reason
+    to open. It now asks, in a window, with three
+    answers: Download and install, Not now, and
+    Release page. Nothing is downloaded until you
+    press one of them.
+
+  * THE BROWSER NO LONGER OPENS BY ITSELF. Pressing
+    the button in Settings opened the release page
+    at the same moment it started the install, so a
+    press produced a download and a browser window
+    side by side. The button installs and says
+    where the page is; the page opens only when you
+    ask for it.
 [1.1.2] - the battery that went away when the dongle arrived
 
   A patch, because nothing was added to MONI that was
