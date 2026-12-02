@@ -1,3 +1,28 @@
+[1.1.2] - the battery that went away when the dongle arrived
+
+  A patch, because nothing was added to MONI that was
+  not already there.
+
+  * A MOUSE OR KEYBOARD ON ITS OWN 2.4 GHz RECEIVER
+    SHOWED NO BATTERY. MONI read a wireless device's
+    battery the way Windows does, by asking the device
+    over Bluetooth, and that is the only way a
+    Bluetooth device can be read. Move the same mouse
+    to its Logitech receiver and it is not a Bluetooth
+    device any more: it leaves the paired list, it
+    carries no Bluetooth battery service, and the
+    reading vanished from the board while the device
+    itself kept working perfectly.
+
+    It is now read over HID++ as well, which is the
+    protocol a Logitech receiver speaks to the devices
+    paired to it. The reading keeps the same name and
+    the same id, so a tile already on your board needed
+    no change: whichever way the device is connected,
+    the same tile shows the same figure.
+
+    A device that is asleep keeps its reading and draws
+    a dash, rather than disappearing from the board.
 [1.1.1] - the update that could not check itself
 
   A patch, because nothing was added to MONI.
