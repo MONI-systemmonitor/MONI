@@ -1,3 +1,9 @@
+[1.1.9] - the update that installs itself, for the third time
+
+  Nothing is added and nothing is fixed. The same
+  program as 1.1.8 with a new number, so that the
+  install can be watched by the person installing
+  it rather than only by the session that fixed it.
 [1.1.8] - the update that installs itself, again
 
   Nothing is added and nothing is fixed. The same
