@@ -1,3 +1,14 @@
+[1.1.6] - the update that installs itself
+
+  Nothing is added and nothing is fixed. This is
+  the same program as 1.1.5 with a new number, so
+  that the update path can be seen working end to
+  end: a copy sitting on 1.1.5 is offered this,
+  downloads it, checks that it arrived whole,
+  closes itself, installs it and starts again.
+
+  If you are reading this after MONI installed
+  itself, the whole path worked.
 [1.1.5] - the crash after the update window
 
   A patch. 1.1.4 opened, showed the update window,
