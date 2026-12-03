@@ -1,3 +1,27 @@
+[1.1.7] - the update that closed MONI instead of installing
+
+  A patch. Download and install found the new
+  version, downloaded it, checked that it had
+  arrived whole - and then closed MONI without
+  ever running the installer.
+
+  * CLOSING THE WINDOW ENDED THE PROCESS, AND THE
+    INSTALLER HAD NOT STARTED YET. MONI ends its
+    own process when its window closes, deliberately
+    - a leftover process was a fault of its own -
+    so the closing path was the last thing that ever
+    ran. The installer was already on disk, checked,
+    and simply never run. The hand-over now says
+    that it is closing to make room, and the process
+    ends with the installer rather than before it.
+
+  * AND IT NO LONGER WAITS FOR A BUTTON. The
+    window said "MONI will start again by itself"
+    and then waited for a press of Close, which
+    made that sentence false. A successful update
+    pauses a moment and goes; a failed one still
+    waits, because reading the reason is the whole
+    point of the window then.
 [1.1.6] - the update that installs itself
 
   Nothing is added and nothing is fixed. This is
