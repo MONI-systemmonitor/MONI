@@ -1,3 +1,24 @@
+[1.1.5] - the crash after the update window
+
+  A patch. 1.1.4 opened, showed the update window,
+  and closed by itself a few seconds later.
+
+  * A BATTERY READER KEPT ASKING A CLOSED RECEIVER
+    FOR MORE. Reading a receiver's answers needs a
+    thread waiting on the device, and the only way
+    to end that wait is to close the device
+    underneath it. The thread then asked again, on
+    a handle that was already gone, and an
+    unhandled exception on a background thread
+    takes the whole program with it. That is caught
+    now: closing the receiver is what it looks
+    like, not something to crash over.
+
+  Measured after the fix: MONI ran past two
+  sweeps, found both devices on the first
+  (MX Mechanical 25 %, MX Master 3S 50 %) and kept
+  their readings when they were asleep on the
+  second.
 [1.1.4] - MONI opens again
 
   A patch, and it is 1.1.3 made right.
