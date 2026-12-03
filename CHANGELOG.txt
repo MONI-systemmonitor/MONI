@@ -1,3 +1,16 @@
+[1.1.10] - the devices that vanished from Add a tile
+
+  A patch.
+
+  * A SLEEPING MOUSE OR KEYBOARD DISAPPEARED FROM
+    THE PICKERS. A device that was asleep when the
+    battery was read was marked unavailable, and
+    Add a tile offers only available devices - so
+    the device vanished from the list while it was
+    sitting on the desk. Availability is a fact
+    about the machine; the figure is a fact about
+    the moment, and a dash is what a missing figure
+    already means.
 [1.1.9] - the update that installs itself, for the third time
 
   Nothing is added and nothing is fixed. The same
