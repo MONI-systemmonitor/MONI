@@ -1,3 +1,11 @@
+[1.1.8] - the update that installs itself, again
+
+  Nothing is added and nothing is fixed. The same
+  program as 1.1.7 with a new number, so that the
+  hand-over can be watched working: a copy sitting
+  on 1.1.7 is offered this, downloads it, checks
+  that it arrived whole, closes itself, runs the
+  installer and starts again.
 [1.1.7] - the update that closed MONI instead of installing
 
   A patch. Download and install found the new
