@@ -1,3 +1,20 @@
+[1.1.11] - the headset that was never asked again
+
+  A patch.
+
+  * A HEADSET SWITCHED OFF AT STARTUP GOT NO
+    READING FOR THE WHOLE SESSION. MONI asked the
+    receiver once, when it opened, and if no
+    headset answered it concluded that there was
+    none - and never asked again, however long the
+    headset was on afterwards. Measured: the log
+    said "no Logitech LIGHTSPEED headset on this
+    machine" while the headset check, run seconds
+    later against the same receiver, read 89 %.
+
+    It is asked on a clock now, like every other
+    battery. "It did not answer once" is not "it is
+    not here".
 [1.1.10] - the devices that vanished from Add a tile
 
   A patch.
